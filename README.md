@@ -2,8 +2,7 @@
 
 Aplikasi web interaktif untuk menghitung dan menyimulasikan **Jarak Pandang Henti (JPH)** serta **Jarak Pandang Mendahului (JPM)** pada perencanaan geometrik jalan raya berdasarkan **Pedoman Desain Geometrik Jalan (Bina Marga 2021)**.
 
-🔗 **Buka Aplikasi Web:** [https://kalkulator-jarak-pandang.streamlit.app](https://kalkulator-jarak-pandang.streamlit.app)
-
+🔗 **Buka Aplikasi Web:** [https://kalkulatorjphjpm-talithaaplikom.streamlit.app/](https://kalkulatorjphjpm-talithaaplikom.streamlit.app/)
 ## Fitur Utama
 - **Perhitungan JPH & JPM Otomatis:** Menghitung jarak tanggap ($J_{ht}$), jarak pengereman ($J_{hf}$), serta komponen mendahului ($d_1, d_2, d_3, d_4$) lengkap dengan regresi empiris otomatis.
 - **Evaluasi Keamanan & Marka Jalan:** Membandingkan jarak pandang desain dengan kondisi lapangan eksisting beserta rekomendasi marka jalan.
