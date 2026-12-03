@@ -364,7 +364,7 @@ def render_jpm_smooth_anim(d1, d2, d3, d4, jpm_total):
             <line x1="{x0}" y1="186" x2="{x0}" y2="202" stroke="#1e3a5f" stroke-width="1.5"/>
             <line x1="{x_d1}" y1="186" x2="{x_d1}" y2="202" stroke="#1e3a5f" stroke-width="1.5"/>
             <line x1="{x_d12}" y1="186" x2="{x_d12}" y2="202" stroke="#1e3a5f" stroke-width="1.5"/>
-            <line x1="{x_d123}" y1="186" x2="{x_<line x1="{x_d123}" y1="186" x2="{x_d123}" y2="202" stroke="#1e3a5f" stroke-width="1.5"/>
+            <line x1="{x_d123}" y1="186" x2="{x_d123}" y2="202" stroke="#1e3a5f" stroke-width="1.5"/>
 
             <line x1="{x0}" y1="194" x2="{x_d1}" y2="194" stroke="#1e3a5f" stroke-width="2"/>
             <text x="{(x0 + x_d1)/2}" y="214" text-anchor="middle" fill="#1e3a5f" font-size="11" font-weight="600">d1 = {d1:.1f} m</text>
